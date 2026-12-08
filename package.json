@@ -1,0 +1,30 @@
+{
+  "name": "markdown-preview-smooth-scroll",
+  "displayName": "Markdown Preview Smooth Scroll",
+  "description": "Makes the built-in Markdown preview ease to follow the editor instead of jumping",
+  "version": "0.1.0",
+  "publisher": "local",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "markdown",
+    "preview",
+    "scroll",
+    "smooth"
+  ],
+  "contributes": {
+    "markdown.previewScripts": [
+      "./media/smoothScroll.js"
+    ]
+  },
+  "scripts": {
+    "test": "node --test",
+    "package": "npx @vscode/vsce package --allow-missing-repository --skip-license"
+  }
+}
