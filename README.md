@@ -14,5 +14,4 @@ Then run **Developer: Reload Window**.
 ## Notes
 
 - Change `TAU` in `media/smoothScroll.js` to adjust how tightly the preview follows. Lower is tighter.
-- This relies on VS Code preview internals. If an update changes them, the preview just goes back to jumping.
 - Run tests with `npm test`.
