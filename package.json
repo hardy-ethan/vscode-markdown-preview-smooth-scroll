@@ -2,7 +2,7 @@
   "name": "markdown-preview-smooth-scroll",
   "displayName": "Markdown Preview Smooth Scroll",
   "description": "Makes the built-in Markdown preview ease to follow the editor instead of jumping",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "publisher": "local",
   "license": "MIT",
   "private": true,

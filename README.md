@@ -6,7 +6,7 @@ A VS Code extension that makes the built-in Markdown preview glide to follow the
 
 ```sh
 npm run package
-code --install-extension markdown-preview-smooth-scroll-0.1.0.vsix
+code --install-extension markdown-preview-smooth-scroll-1.0.0.vsix
 ```
 
 Then run **Developer: Reload Window**.
