@@ -1,7 +1,7 @@
 {
   "name": "markdown-preview-smooth-scroll",
   "displayName": "Markdown Preview Smooth Scroll",
-  "description": "Makes the built-in Markdown preview ease to follow the editor instead of jumping",
+  "description": "Makes VS Code's Markdown preview and editor glide to follow each other instead of jumping",
   "version": "1.0.0",
   "publisher": "local",
   "license": "MIT",
@@ -21,7 +21,12 @@
   "contributes": {
     "markdown.previewScripts": [
       "./media/smoothScroll.js"
-    ]
+    ],
+    "configurationDefaults": {
+      "[markdown]": {
+        "editor.smoothScrolling": true
+      }
+    }
   },
   "scripts": {
     "test": "node --test",
